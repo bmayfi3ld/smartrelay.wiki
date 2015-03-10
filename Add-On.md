@@ -1,0 +1,2 @@
+# Add-On
+The addon is a Google Sheets addon. You can use any sheets file and once installed it will configure all the ui and generate a web interface for management of the smart relay. You will need the URL of the sheet for the cloud functionality of the smart relay to work.
